@@ -90,4 +90,4 @@ The Dribbble Clone webpage was successfully executed in the local Django develop
 
 
 ## RESULT:
-The Project for responsive web design in creating a clone of dribble.com is completed successfully.
+The Project for responsive web design in creating a clone of dribbble.com is completed successfully.
