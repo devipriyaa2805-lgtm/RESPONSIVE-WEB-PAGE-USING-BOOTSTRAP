@@ -1,5 +1,5 @@
 
-## EX.NO:08 Responsive Web Design using Bootstrap
+## EX.NO: 08 Responsive Web Design using Bootstrap
 
 ## Date: 03-12-2026
 
