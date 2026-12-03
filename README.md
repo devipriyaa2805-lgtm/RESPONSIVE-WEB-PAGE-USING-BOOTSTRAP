@@ -75,14 +75,6 @@ urlpatterns = [
 ### 4. HTML Program
 The complete Bootstrap HTML program is available in:
 [home/templates/index.html](home/templates/index.html)
-
-## FEATURES
-- Responsive navigation bar
-- Hero section with headline and search bar
-- Design gallery with images and likes count
-- Call-to-action section
-- Footer with student name and roll number
-- Bootstrap 5 responsive grid and components
   
 ## OUTPUT:
 
