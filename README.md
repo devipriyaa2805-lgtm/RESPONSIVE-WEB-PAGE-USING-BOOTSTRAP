@@ -82,10 +82,10 @@ The Dribbble Clone webpage was successfully executed in the local Django develop
 
 **Localhost URL:** http://127.0.0.1:8000/
 
-# 1.
+## 1.
 <img width="1920" height="1019" alt="output1" src="https://github.com/user-attachments/assets/4d4f2399-6ad8-40ea-b2d2-061af24d91b0" />
 
- # 2.
+## 2.
 <img width="1908" height="1015" alt="output2" src="https://github.com/user-attachments/assets/2f616b83-1705-4f11-b7de-d0106ce34e63" />
 
 
