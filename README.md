@@ -1,9 +1,11 @@
-# Case Study: Dribble Clone
-## Date:
+
+## EX.NO:08 Responsive Web Design using Bootstrap
+
+## Date: 03-12-2026
 
 ## AIM:
-To create a simplified clone of Dribbble (https://dribbble.com/) landing page.
 
+To create a simplified clone of Dribbble (https://dribbble.com/) landing page.
 
 ## DESIGN STEPS:
 
@@ -44,4 +46,4 @@ Publish the website in the LocalHost.
 
 
 ## RESULT:
-The project for responsive web design in creating a clone of dribble.com is completed successfully.
+The Project for responsive web design in creating a clone of dribble.com is completed successfully.
